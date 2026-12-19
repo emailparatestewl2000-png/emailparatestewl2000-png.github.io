@@ -5,4 +5,12 @@
         "package_name": "io.github.emailparatestewl2000png.zappo",
         "sha256_cert_fingerprints": ["A5:EE:1E:9A:66:5E:4D:6E:6F:D1:FE:4A:8F:FE:39:71:A7:96:29:E1:FD:14:53:34:E8:32:DA:62:1D:AC:5B:28"]
       }
+    },
+    {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.emailparatestewl2000png.rotasbike",
+        "sha256_cert_fingerprints": ["BD:10:35:E8:6A:18:30:4D:B8:A3:51:28:7F:A8:45:95:24:47:A0:5B:80:00:F7:DA:98:30:5D:F7:14:C0:48:2E"]
+      }
     }]
